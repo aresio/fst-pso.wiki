@@ -1,0 +1,1 @@
+![](https://ars.els-cdn.com/content/image/1-s2.0-S2210650216303534-gr3.sml)
