@@ -10,7 +10,7 @@ If you find FST-PSO useful for your research, please cite it as:
 
 Nobile, Cazzaniga, Besozzi, Colombo, Mauri, Pasi, “Fuzzy Self-Tuning PSO: A Settings-Free Algorithm for Global Optimization”, Swarm & Evolutionary Computation, 2017 ([doi:10.1016/j.swevo.2017.09.001](http://www.sciencedirect.com/science/article/pii/S2210650216303534?via%3Dihub))
 
-## Why FST-PSO?
+## Why using FST-PSO?
 
 FST-PSO was specifically design to be 1) extremely easy to use (no settings!) and 2) more effective than normal PSO. Thus, the API is extremely simple and straightforward: 
 * create a `FuzzyPSO` class;
