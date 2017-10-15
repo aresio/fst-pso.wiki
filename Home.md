@@ -22,4 +22,4 @@ Yes. You can pass the number of iterations as argument (max_`iter`) to `solve_wi
 
 ## Can I distribute the fitness evaluations?
 
-Yes. In alternative to the `set_fitness()` method, you can use the `set_parallel_fitness()` method.
+Yes. In alternative to the `set_fitness()` method, you can use the `set_parallel_fitness()` method. In this case, you must specify as argument a function which receives the whole population and must return the vector of the fitness values for the whole population.
