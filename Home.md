@@ -11,5 +11,9 @@ FST-PSO is a settings-free version of the global optimization algorithm known as
 FST-PSO was specifically design to be 1) extremely easy to use (no settings!) and 2) more effective than normal PSO. Thus, the API is extremely simple and straightforward: 
 * create a `FuzzyPSO` class;
 * specify the search space with its `set_search_space()` method;
-* specify a fitness function with the `set_fitness` method;
+* specify a fitness function with the `set_fitness()` method;
 * launch the optimization with the `solve_with_fstpso()` method.
+
+## Are there any optional settings?
+
+Yes. You can pass the number of iterations as argument (max_`iter`) to `solve_with_fstpso()`.
