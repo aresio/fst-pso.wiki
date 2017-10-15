@@ -22,7 +22,7 @@ Please note that you *must* specify the search space *before* setting the fitnes
 
 ## Are there any optional settings?
 
-Yes. You can pass the number of iterations as argument (max_`iter`) to `solve_with_fstpso()`.
+Yes. You can pass the number of iterations as argument (`max_iter`) to `solve_with_fstpso()`.
 
 ## Can I distribute the fitness evaluations?
 
