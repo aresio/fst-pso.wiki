@@ -26,4 +26,5 @@ Yes. You can pass the number of iterations as argument (`max_iter`) to `solve_wi
 
 ## Can I distribute the fitness evaluations?
 
-Yes. In alternative to the `set_fitness()` method, you can use the `set_parallel_fitness()` method. In this case, you must specify as argument a function which receives the whole population and must return the vector of the fitness values for all particles. Please note that the position of a particle is contained in the field `.X`.
+Yes. In alternative to the `set_fitness()` method, you can use the `set_parallel_fitness()` method. In this case, you must specify as argument a function which receives the whole population and must return the vector of the fitness values for all particles. This wrapper function is responsible for the calculations of all fitness functions in a distributed or parallel fashion (e.g., GPU, threads pool).
+Please note that the position of a particle is contained in the field `.X`.
