@@ -24,7 +24,7 @@ Please note that you *must* specify the search space *before* setting the fitnes
 
 Yes:
 * you can pass the number of iterations as argument (`max_iter`) to `solve_with_fstpso()`;
-* you can use a non-uniform initialization of the particles using the optional argument creation_method of `solve_with_pso()`. For instance, you can leverage `solve_with_fstpso(creation_method={'name': 'logarithmic'})`;
+* you can use a non-uniform initialization of the particles using the optional argument creation_method of `solve_with_pso()`. For example: `solve_with_fstpso(creation_method={'name': 'logarithmic'})`;
 * you can also override the heuristics for the swarm size, by explicitly setting the number of particles with the method `set_swarm_size()`.
 
 ## Can I distribute the fitness evaluations?
