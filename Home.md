@@ -18,7 +18,7 @@ FST-PSO was specifically designed to be 1) extremely easy to use (no settings!) 
 * specify a fitness function with the `set_fitness()` method. Please note that the argument of this method *must* be a function which receives the position of a particle as argument and returns its fitness value as a real number;
 * launch the optimization with the `solve_with_fstpso()` method.
 
-Please note that you *must* specify the search space *before* setting the fitness function, because the `set_fitness()` method is designed to automatically test the proper functioning of the fitness function.
+Please note that you *must* specify the search space *before* setting the fitness function, because the `set_fitness()` method is designed to automatically test the proper functioning of the fitness function. You can exclude this check by using the optional argument `skip_test=True`.
 
 ## Are there any optional settings?
 
