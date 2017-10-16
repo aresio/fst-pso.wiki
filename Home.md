@@ -22,7 +22,7 @@ Please note that you *must* specify the search space *before* setting the fitnes
 
 ## Are there any optional settings?
 
-Yes. You can pass the number of iterations as argument (`max_iter`) to `solve_with_fstpso()`.
+Yes. You can pass the number of iterations as argument (`max_iter`) to `solve_with_fstpso()`. You can also override the heuristics for the swarm size, by explicitly setting the number of particles with the method `set_swarm_size()`.
 
 ## Can I distribute the fitness evaluations?
 
