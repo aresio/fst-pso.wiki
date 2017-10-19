@@ -14,7 +14,7 @@ Nobile, Cazzaniga, Besozzi, Colombo, Mauri, Pasi, “Fuzzy Self-Tuning PSO: A Se
 
 ## Why using FST-PSO?
 
-FST-PSO was specifically designed to be 1) more effective than normal PSO and its competitors (please, check out the paper for additional info) and 2) extremely easy to use (no settings!) . Thus, the API is extremely simple and straightforward: 
+FST-PSO was specifically designed to be 1) more effective than normal PSO and its competitors (please, check out the paper for additional info) and 2) extremely easy to use (no settings!). Thus, the API is extremely simple and straightforward: 
 * create a `FuzzyPSO` class;
 * specify the search space with its `set_search_space()` method;
 * specify a fitness function with the `set_fitness()` method. Please note that the argument of this method *must* be a function which receives the position of a particle as argument and returns its fitness value as a real number;
