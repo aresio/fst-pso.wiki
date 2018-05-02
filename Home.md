@@ -8,7 +8,7 @@ FST-PSO is a settings-free version of the global optimization algorithm known as
 
 If you find FST-PSO useful for your research, please cite it as:
 
-Nobile, Cazzaniga, Besozzi, Colombo, Mauri, Pasi, “Fuzzy Self-Tuning PSO: A Settings-Free Algorithm for Global Optimization”, Swarm & Evolutionary Computation, 2017 ([doi:10.1016/j.swevo.2017.09.001](http://www.sciencedirect.com/science/article/pii/S2210650216303534?via%3Dihub))
+Nobile, Cazzaniga, Besozzi, Colombo, Mauri, Pasi, “Fuzzy Self-Tuning PSO: A Settings-Free Algorithm for Global Optimization”, Swarm & Evolutionary Computation, 39:70-85, 2018 ([doi:10.1016/j.swevo.2017.09.001](http://www.sciencedirect.com/science/article/pii/S2210650216303534?via%3Dihub))
 
 ## Why using FST-PSO?
 
