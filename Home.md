@@ -1,6 +1,4 @@
-Welcome to the fst-pso wiki!
-
-We encourage everyone to participate in this wiki. Please remember that, in order to modify the wiki, you need to create an account (top right corner). 
+Welcome to the FST-PSO wiki!
 
 If you are experiencing problems with FST-PSO, please check the [troubleshooting page](https://github.com/aresio/fst-pso/wiki/Troubleshooting).
 
