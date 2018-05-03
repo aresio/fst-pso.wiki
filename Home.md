@@ -27,6 +27,14 @@ Yes:
 * you can use a non-uniform initialization of the particles using the optional argument creation_method of `solve_with_pso()`. For example: `solve_with_fstpso(creation_method={'name': 'logarithmic'})`;
 * you can also override the heuristics for the swarm size, by explicitly setting the number of particles with the method `set_swarm_size()`.
 
+You can disable the fuzzy rules for the social factor, cognitive factor, inertia weight, minimum velocity, and maximum velocity by using the following methods before calling `solve_with_fstpso()`:
+* `disable_fuzzyrule_social()`;
+* `disable_fuzzyrule_cognitive()`;
+* `disable_fuzzyrule_inertia()`;
+* `disable_fuzzyrule_minvelocity()`;
+* `disable_fuzzyrule_maxvelocity()`.
+
+
 ## Can I distribute the fitness evaluations?
 
 Yes. In alternative to the `set_fitness()` method, you can use the `set_parallel_fitness()` method. In this case, you must specify as argument a function which receives the whole population (i.e., a list of lists containing the positions of all particles) and must return the vector of the fitness values for all particles. This wrapper function is responsible for the calculations of all fitness functions in a distributed or parallel fashion (e.g., GPU, threads pool).
