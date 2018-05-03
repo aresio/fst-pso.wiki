@@ -1,7 +1,7 @@
 This page collects a list of possible pitfalls in the use of FST-PSO. If you cannot find your issue in this list, please write an e-mail to: [nobile@disco.unimib.it](mailto:nobile@disco.unimib.it).
 
 * **My code crashes by saying "ImportError: No module names fcl.Reader"**
-<br/>**Solution**: install the [ANTL3 python runtime](https://github.com/antlr/antlr3/tree/master/runtime/Python).
+<br/>**Solution**: install the [ANTLR3 python runtime](https://github.com/antlr/antlr3/tree/master/runtime/Python).
 <br/>**Explanation**: this problem was due to missing ANTLR3 python runtime using versions of FST-PSO older than 1.4.0. Please update your FST-PSO installation.
 
 * **My code crashes by saying "ERROR: the specified function does not seem to implement a correct fitness function"**
