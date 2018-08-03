@@ -23,7 +23,7 @@ Please note that you *must* specify the search space *before* setting the fitnes
 ## Are there any optional settings?
 
 Yes:
-* you can pass the number of iterations as argument (`max_iter`) to `solve_with_fstpso()`;
+* you can pass the number of iterations as argument (`max_iter`) to `solve_with_fstpso()`. Default is 100 iterations;
 * you can use a non-uniform initialization of the particles using the optional argument creation_method of `solve_with_pso()`. For example: `solve_with_fstpso(creation_method={'name': 'logarithmic'})`;
 * you can also override the heuristics for the swarm size, by explicitly setting the number of particles with the method `set_swarm_size()`.
 
@@ -33,6 +33,8 @@ You can disable the fuzzy rules for the social factor, cognitive factor, inertia
 * `disable_fuzzyrule_inertia()`;
 * `disable_fuzzyrule_minvelocity()`;
 * `disable_fuzzyrule_maxvelocity()`.
+
+## Logging performances and testing
 
 FST-PSO now provides two logging facilities. You can log to file the information about the best individual of the swarm at each iteration (fitness and structure) by adding the following optional arguments to `solve_with_fstpso()`:
 * `dump_best_fitness = filename`; 
