@@ -34,6 +34,9 @@ You can disable the fuzzy rules for the social factor, cognitive factor, inertia
 * `disable_fuzzyrule_minvelocity()`;
 * `disable_fuzzyrule_maxvelocity()`.
 
+FST-PSO now provides two logging facilities. You can log to file the information about the best individual of the swarm at each iteration (fitness and structure) by adding the following optional arguments to `solve_with_fstpso()`:
+* `dump_best_fitness = filename`; 
+* `dump_best_solution = filename`.
 
 ## Can I distribute the fitness evaluations?
 
