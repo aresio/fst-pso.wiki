@@ -34,6 +34,8 @@ You can disable the fuzzy rules for the social factor, cognitive factor, inertia
 * `disable_fuzzyrule_minvelocity()`;
 * `disable_fuzzyrule_maxvelocity()`.
 
+You can provide a list/array of guesses to the initial population using the optional argument `initial_guess_list` of the `solve_with_fstpso()` method. Please note that the number of guesses must be smaller than the swarm size.
+
 ## Logging performances and testing
 
 FST-PSO now provides two logging facilities. You can log to file the information about the best individual of the swarm at each iteration (fitness and structure) by adding the following optional arguments to `solve_with_fstpso()`:
